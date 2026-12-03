@@ -28,7 +28,7 @@
 
     <jackson.version>3.2.3</jackson.version>
     <slf4j.version>2.0.17</slf4j.version>
-    <logback.version>1.5.18</logback.version>
+    <logback.version>1.5.38</logback.version>
     <jline.version>4.4.8</jline.version>
     <jmdns.version>3.6.3</jmdns.version>
     <sshd.version>2.20.0</sshd.version>
